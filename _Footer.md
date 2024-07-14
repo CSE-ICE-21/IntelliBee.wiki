@@ -1,5 +1,1 @@
-
-IntelliBee -  Smart Monitoring System 
-
-***
-CS3283 - Embedded Systems Project
+**IntelliBee** -  Smart Monitoring System | CS3283 - Embedded Systems Project
