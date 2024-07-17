@@ -61,9 +61,14 @@ Beekeeping offers significant economic potential for Sri Lanka:
 
 ### Problems in Beekeeping (and IntelliBee's Solutions)
 
-Beekeepers face numerous challenges that threaten colony health and honey production. IntelliBee can address these issues through its intelligent monitoring system:
+![Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/Diseases.png)
+
+_Source - [Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/img110.jpg)_
+
+Beekeepers face numerous challenges that threaten colony health and honey production. IntelliBee can address these issues through its intelligent monitoring system
 
 **Problem:** **Disease and Pest Detection:**
+
 
 * **Challenge:** Early detection of diseases like American Foulbrood or pests like Varroa mites is crucial for preventing colony collapse.
 * **IntelliBee Solution:** Integrate sensors to monitor hive temperature, humidity, and acoustics. Deviations from normal ranges can indicate disease or pest infestation, allowing for prompt intervention.
