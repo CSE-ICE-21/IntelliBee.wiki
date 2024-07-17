@@ -1,13 +1,13 @@
 # Beekeeping & Bees
 ## Background for IntelliBee Project
-![Beekeeper](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/img1537.jpg)
+![Beekeeper](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/img1537.jpg)
 _Source - [HOW TO GET STARTED Keeping Bees for the Absolute Beginner](https://www.beekeepingmadesimple.com/blog/how-to-start-beekeeping)_
 ### Introduction
 
 Honey bees are fascinating creatures that play a crucial role in our ecosystem. Not only do they produce honey, a valuable food source, but they are also responsible for pollinating a wide variety of crops, contributing significantly to global food security. Understanding the intricacies of bee behavior and the challenges faced by beekeepers is essential for developing an intelligent beehive monitoring system like IntelliBee.
 
 ### Bee Life Cycle
-![HoneyBee Life Cycle](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/HONEY-BEE-LIFE-CYCLE-CHART_page-0001.jpg)
+![HoneyBee Life Cycle](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/HONEY-BEE-LIFE-CYCLE-CHART_page-0001.jpg)
 _Source - [The Complete Bee life Cycle](https://www.valleybees.org.au/wp-content/uploads/2017/10/HONEY-BEE-LIFE-CYCLE-CHART.pdf)_
 
 Honey bees undergo a complete metamorphosis, progressing through four distinct stages:
@@ -20,7 +20,7 @@ Honey bees undergo a complete metamorphosis, progressing through four distinct s
 The duration of each stage varies depending on the caste of the bee: queen, worker, or drone.
 
 ### Bee Types
-![Bee Types](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/Bee-Types.png)
+![Bee Types](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Bee-Types.png)
 
 _Source - [HOW TO GET STARTED Keeping Bees for the Absolute Beginner](https://www.beekeepingmadesimple.com/blog/how-to-start-beekeeping)_
 
@@ -48,7 +48,7 @@ Beekeeping in Sri Lanka exists at various levels:
 * **Emerging private sector:** Growing trend of commercial beekeeping and cottage industries focusing on value-added products.
 
 ### Economic Value of Beekeeping
-![Market Value of Bee Keeping](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/Honey_export_lk.jpg)
+![Market Value of Bee Keeping](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Honey_export_lk.jpg)
 
 _Source - [Market Value Bee Honey - Sri Lanka](https://oec.world/en/profile/bilateral-product/honey/reporter/lka)_
 
@@ -61,7 +61,7 @@ Beekeeping offers significant economic potential for Sri Lanka:
 
 ### Problems in Beekeeping (and IntelliBee's Solutions)
 
-![Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/Diseases.png)
+![Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Diseases.png)
 
 _Source - [Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/img110.jpg)_
 
