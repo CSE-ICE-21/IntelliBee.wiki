@@ -1,4 +1,4 @@
-IntelliBee is revolutionizing beekeeping by going beyond traditional monitoring methods. Our innovative research project leverages the power of artificial intelligence and IoT technology to provide unprecedented insights into hive health, behavior, and productivity.  
+IntelliBee is revolutionizing beekeeping by going beyond traditional monitoring methods. This innovative research project leverages the power of artificial intelligence and IoT technology to provide unprecedented insights into hive health, behavior, and productivity.
 
 ## What sets IntelliBee apart is our novel approach
 ### Sound & Pheromone Analysis
