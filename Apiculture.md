@@ -63,7 +63,7 @@ Beekeeping offers significant economic potential for Sri Lanka:
 
 Exports and Market Value of natural honey in recent years
 
-![Exports and Market Value](Assets/Honey_market_sri_lanka.png)
+![Exports and Market Value](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Honey_market_sri_lanka.png)
 
 _Source - [World Bank (WITS)](https://wits.worldbank.org/trade/comtrade/en/country/LKA/year/2020/tradeflow/Exports/partner/ALL/product/040900#)_
 
