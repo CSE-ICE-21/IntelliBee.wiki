@@ -111,7 +111,7 @@ _Source - [Evaluation of the Economic Importance of Remote Honey Bee (Apis melli
 
 ## Problem Validation
 
-![Agriculture Department Labuduwa](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Assets/Agriculture_Department_Labuduwa.jpeg)
+![Agriculture Department Labuduwa](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Agriculture_Department_Labuduwa.jpeg)
 
 Through discussions with beekeeping experts and stakeholders at the Sri Lanka School of Agriculture (Labuduwa) several key problems in the beekeeping industry were identified and validated. The primary issues include swarming, absconding, disease management, and environmental monitoring, with swarming emerging as the most critical challenge in need of immediate intervention.
 
@@ -142,4 +142,4 @@ _Department of Agriculture_ \
 _Deputy Director_ \
 94 70 466 74331
 
-![Request Letter](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Assets/Assets/Request_letter.png)
+![Request Letter](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Request_letter.png)
