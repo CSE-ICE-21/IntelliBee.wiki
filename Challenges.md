@@ -94,16 +94,15 @@ A calculation of the potential losses caused by honey bee colony swarming should
 
 **Calculation for honey bee colony swarming**
 
-$ \text{Potential losses } (L_{pot}) = P_{queen} + (P_{bee} * \text{NumOfBees}) + (L_{honey} * P_{honey}) 
-$
+$\text{Potential losses } (L_{pot}) = P_{queen} + (P_{bee} * \text{NumOfBees}) + (L_{honey} * P_{honey})$
 
 Where:
-- $ P_{queen} = Price\ of\ the\ bee\ queen\ (EUR)$
+- $P_{queen} = Price\ of\ the\ bee\ queen\ (EUR)$
 - $P_{bee}  = Price\ of\ one\ bee\ (EUR)$
-- $ \text{NumOfBees} = Number\ of\ bees\ leaving\ the\ hive\  (\text{all worker bees in the colony} * 0.75) $
+- $\text{NumOfBees} = Number\ of\ bees\ leaving\ the\ hive\  (\text{all worker bees in the colony} * 0.75)$
   - Small colony: up to 7000 worker bees
   - Large colony: up to 30,000 worker bees
-- $ L_{honey}  = Potentially\ uncollected\ honey\ (kg)\ (\text{half of the average honey production per colony per season})$
+- $L_{honey}  = Potentially\ uncollected\ honey\ (kg)\ (\text{half of the average honey production per colony per season})$
 - $P_{honey} = Honey\ price\ per\ kg\ (EUR)$
 
 _Source - [Evaluation of the Economic Importance of Remote Honey Bee (Apis mellifera) Colony Swarming Detection](https://www.mdpi.com/2077-0472/11/10/967)_
