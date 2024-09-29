@@ -50,9 +50,8 @@ Beekeeping in Sri Lanka exists at various levels:
 Bee Development Unit - [Bidunuwewa](https://doa.gov.lk/etc-bee_development_unit/)
 
 ### Economic Value of Beekeeping
-![Market Value of Bee Keeping](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Honey_export_lk.jpg)
 
-_Source - [Market Value Bee Honey - Sri Lanka](https://oec.world/en/profile/bilateral-product/honey/reporter/lka)_
+
 
 Beekeeping offers significant economic potential for Sri Lanka:
 
@@ -67,6 +66,8 @@ Exports and Market Value of natural honey in recent years
 
 _Source - [World Bank (WITS)](https://wits.worldbank.org/trade/comtrade/en/country/LKA/year/2020/tradeflow/Exports/partner/ALL/product/040900#)_
 
+_Source - [Market Value Bee Honey - Sri Lanka](https://oec.world/en/profile/bilateral-product/honey/reporter/lka)_
+
 ### Problems in Beekeeping (and IntelliBee's Solutions)
 
 ![Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Diseases.png)
@@ -74,33 +75,5 @@ _Source - [World Bank (WITS)](https://wits.worldbank.org/trade/comtrade/en/count
 _Source - [Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/img110.jpg)_
 
 Beekeepers face numerous challenges that threaten colony health and honey production. IntelliBee can address these issues through its intelligent monitoring system
-
-**Problem** - **Disease and Pest Detection**
-
-
-* **Challenge** - Early detection of diseases like American Foulbrood or pests like Varroa mites is crucial for preventing colony collapse.
-* **IntelliBee Solution** - Integrate sensors to monitor hive temperature, humidity, and acoustics. Deviations from normal ranges can indicate disease or pest infestation, allowing for prompt intervention.
-
-**Problem** - **Queen Health and Productivity**
-
-* **Challenge** - A healthy queen is essential for colony growth and honey production. Queen failure can go unnoticed, leading to colony decline.
-* **IntelliBee Solution** - Utilize acoustic analysis to monitor queen activity and identify potential issues like queenlessness or a failing queen.
-
-**Problem** - **Colony Strength and Swarming**
-
-* **Challenge** - Swarming, while a natural process, can lead to honey production loss. Beekeepers need to anticipate and manage swarming effectively.
-* **IntelliBee Solution** - Monitor hive weight and bee activity levels. Sudden changes can indicate swarming preparations, allowing beekeepers to take preventive measures.
-
-**Problem** - **Pesticide Exposure**
-
-* **Challenge** - Pesticide exposure can be detrimental to bee health and honey contamination. Identifying exposure sources is crucial for mitigation.
-* **IntelliBee Solution** - Incorporate sensors for detecting pesticide residues within the hive or on returning bees, enabling beekeepers to identify and address contamination sources.
-
-**Problem** - **Environmental Factors**
-
-* **Challenge** - Factors like temperature, humidity, and nectar flow influence colony behavior and honey production. Beekeepers need real-time insights to optimize hive conditions.
-* **IntelliBee Solution** - Deploy sensors to monitor external environmental factors and provide beekeepers with data to make informed decisions about hive placement, feeding, and management practices.
-
-By addressing these critical challenges, IntelliBee can revolutionize beekeeping practices in Sri Lanka, promoting colony health, increasing honey production, and contributing to the sustainable development of the beekeeping industry. 
 
 
