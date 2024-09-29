@@ -67,13 +67,3 @@ Exports and Market Value of natural honey in recent years
 _Source - [World Bank (WITS)](https://wits.worldbank.org/trade/comtrade/en/country/LKA/year/2020/tradeflow/Exports/partner/ALL/product/040900#)_
 
 _Source - [Market Value Bee Honey - Sri Lanka](https://oec.world/en/profile/bilateral-product/honey/reporter/lka)_
-
-### Problems in Beekeeping (and IntelliBee's Solutions)
-
-![Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Diseases.png)
-
-_Source - [Diseases and Parasites](https://github.com/yasanthaniroshan/IntelliBee/blob/main/Assets/img110.jpg)_
-
-Beekeepers face numerous challenges that threaten colony health and honey production. IntelliBee can address these issues through its intelligent monitoring system
-
-
