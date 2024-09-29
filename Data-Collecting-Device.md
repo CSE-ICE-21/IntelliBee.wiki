@@ -33,7 +33,7 @@ This embedded device is part of the IntelliBee (Smart Hive Monitoring System for
 | **AHT10 Outside**   | SDA = GPIO32, SCL = GPIO33                     | AHT10 Sensor outside the hive          |
 | **SPI for SD Card**   | SD_SCLK = GPIO18, SD_MISO = GPIO19, SD_MOSI = GPIO23, SD_CS = GPIO5 | SD card module for logging data       |
 | **LED_PIN**           | GPIO2                         | LED indicator                    |
-| **MIC_PIN_OUT**       | GPIO34                      | Microphone input second sensor (SCL)|
+| **MIC_PIN_OUT**       | GPIO34                      | Microphone input|
 
 ![Image](https://github.com/CSE-ICE-21/IntelliBee/blob/main/Assets/prototype_data_collecting_device.png)
 

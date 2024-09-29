@@ -1,4 +1,4 @@
-# Beekeeping & Bees
+# Apiculture (Beekeeping) & Bees
 ## Background for IntelliBee Project
 ![Beekeeper](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/img1537.jpg)
 _Source - [HOW TO GET STARTED Keeping Bees for the Absolute Beginner](https://www.beekeepingmadesimple.com/blog/how-to-start-beekeeping)_
@@ -12,10 +12,10 @@ _Source - [The Complete Bee life Cycle](https://www.valleybees.org.au/wp-content
 
 Honey bees undergo a complete metamorphosis, progressing through four distinct stages:
 
-1. **Egg:** The queen lays a single egg in each cell of the honeycomb.
-2. **Larva:**  The egg hatches into a larva, a white, grub-like creature that is fed by worker bees. 
-3. **Pupa:** After several molts, the larva spins a cocoon and enters the pupal stage. Inside the cocoon, it undergoes a remarkable transformation.
-4. **Adult:**  The adult bee emerges from the pupa, ready to fulfill its role within the colony.
+1. **Egg** - The queen lays a single egg in each cell of the honeycomb.
+2. **Larva** - The egg hatches into a larva, a white, grub-like creature that is fed by worker bees. 
+3. **Pupa** - After several molts, the larva spins a cocoon and enters the pupal stage. Inside the cocoon, it undergoes a remarkable transformation.
+4. **Adult** - The adult bee emerges from the pupa, ready to fulfill its role within the colony.
 
 The duration of each stage varies depending on the caste of the bee: queen, worker, or drone.
 
@@ -26,17 +26,17 @@ _Source - [HOW TO GET STARTED Keeping Bees for the Absolute Beginner](https://ww
 
 A honey bee colony comprises three distinct castes, each with specific roles:
 
-* **Queen:** The only fertile female in the colony, responsible for laying eggs. Her pheromones regulate colony unity and behavior.
-* **Worker:** Sterile females that perform all hive tasks, including cleaning, feeding larvae, guarding the hive, foraging for nectar and pollen, and producing honey.
-* **Drone:**  Male bees whose sole purpose is to mate with a virgin queen.
+* **Queen** - The only fertile female in the colony, responsible for laying eggs. Her pheromones regulate colony unity and behavior.
+* **Worker** - Sterile females that perform all hive tasks, including cleaning, feeding larvae, guarding the hive, foraging for nectar and pollen, and producing honey.
+* **Drone** - Male bees whose sole purpose is to mate with a virgin queen.
 
 ### Bees in Sri Lanka
 
 Sri Lanka is home to several honey bee species:
 
-* ***Apis cerana indica* (Indian honey bee)** - The most common species, known for its economic value and suitability for cultivation in beehive boxes. 
-* ***Apis dorsata* (Giant honey bee)** - Aggressive and difficult to cultivate due to their large, open nests. 
-* ***Trigona iridipennis* (Dammar bee)** - A stingless bee species valued for its medicinal honey. However, cultivation in boxes is challenging due to their small nest size.
+* ***Apis cerana indica* (Indian honey bee මී මැස්සා)** - The most common species, known for its economic value and suitability for cultivation in beehive boxes. 
+* ***Apis dorsata* (Giant honey bee බඹරා)** - Aggressive and difficult to cultivate due to their large, open nests. 
+* ***Trigona iridipennis* (Dammar bee කණ මියා)** - A stingless bee species valued for its medicinal honey. However, cultivation in boxes is challenging due to their small nest size.
 
 ### Beekeeping in Sri Lanka
 
@@ -46,6 +46,8 @@ Beekeeping in Sri Lanka exists at various levels:
 * **Hobbyist** - Small-scale beekeeping for personal consumption or limited sale.
 * **State-aided** - Government programs promoting beekeeping through training and resource provision.
 * **Emerging private sector** - Growing trend of commercial beekeeping and cottage industries focusing on value-added products.
+
+Bee Development Unit - [Bidunuwewa](https://doa.gov.lk/etc-bee_development_unit/)
 
 ### Economic Value of Beekeeping
 ![Market Value of Bee Keeping](https://github.com/yasanthaniroshan/IntelliBee/blob/docs/Assets/Honey_export_lk.jpg)
@@ -58,6 +60,12 @@ Beekeeping offers significant economic potential for Sri Lanka:
 * **Pollination services** - Vital for agricultural productivity, especially for fruits, vegetables, and spices.
 * **Value-added products** - Opportunities for developing products like beeswax, bee pollen, and honey-infused goods.
 * **Bee tourism** - Attracting tourists interested in learning about beekeeping practices and honey production.
+
+Exports and Market Value of natural honey in recent years
+
+![Exports and Market Value](Assets/Honey_market_sri_lanka.png)
+
+_Source - [World Bank (WITS)](https://wits.worldbank.org/trade/comtrade/en/country/LKA/year/2020/tradeflow/Exports/partner/ALL/product/040900#)_
 
 ### Problems in Beekeeping (and IntelliBee's Solutions)
 
