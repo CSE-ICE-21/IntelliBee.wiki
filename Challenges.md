@@ -106,3 +106,40 @@ Where:
 - $P_{honey} = Honey\ price\ per\ kg\ (EUR)$
 
 _Source - [Evaluation of the Economic Importance of Remote Honey Bee (Apis mellifera) Colony Swarming Detection](https://www.mdpi.com/2077-0472/11/10/967)_
+
+
+
+## Problem Validation
+
+![Agriculture Department Labuduwa](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Assets/Agriculture_Department_Labuduwa.jpeg)
+
+Through discussions with beekeeping experts and stakeholders at the Sri Lanka School of Agriculture (Labuduwa) several key problems in the beekeeping industry were identified and validated. The primary issues include swarming, absconding, disease management, and environmental monitoring, with swarming emerging as the most critical challenge in need of immediate intervention.
+
+
+### Why Swarming is the Primary Issue
+
+Among these validated problems, swarming stood out as the most critical challenge for beekeepers in Sri Lanka. The reasoning for focusing on swarming includes 
+
+**High Frequency** - Swarming occurs more frequently than absconding, making it a regular concern for beekeepers.
+
+**Economic Impact** - The financial losses associated with swarming are significant due to the reduction in bee populations and honey production. Preventing swarming can directly improve a beekeeper's profitability.
+
+**Difficult to Detect** - Unlike diseases or pests, which may show visible signs, swarming can happen without clear early indicators. This makes it harder for beekeepers to intervene without the aid of advanced monitoring systems.
+
+
+### Resource Persons
+
+**Duminda Munidasa** \
+_Bee Keeper_ \
+94 71 036 3868
+
+**Ravin  Kodithuwakku** \
+_Agriculture Instructor_ \
+94 71 818 2461
+
+**Maya Wickramasinghe** \
+_Department of Agriculture_ \
+_Deputy Director_ \
+94 70 466 74331
+
+![Request Letter](https://github.com/CSE-ICE-21/IntelliBee/blob/docs/Assets/Assets/Assets/Request_letter.png)
