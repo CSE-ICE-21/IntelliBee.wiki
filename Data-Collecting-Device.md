@@ -92,7 +92,7 @@ The device uses a state machine to transition between various stages
 
 If any step fails, the device retries before proceeding or going force restart
 
-![Image](https://github.com/CSE-ICE-21/IntelliBee/tree/docs/Assets/state-diagram.png)
+![State Diagram](https://github.com/CSE-ICE-21/IntelliBee/tree/docs/Assets/state-diagram.png)
 
 
 ### Configuration
